@@ -64,6 +64,9 @@ Provides a high-level overview of sales performance and business profitability.
 - Net Sales by Customer Segment
 - Key Business Insights
 
+<img width="1546" height="857" alt="page 1" src="https://github.com/user-attachments/assets/9447189c-787c-4791-aa7f-b87fa667235a" />
+
+
 ### Page 2: Discount & Operational Analysis
 
 Focuses on understanding discount patterns, campaign profitability, returns, and operational expenses.
@@ -75,6 +78,9 @@ Focuses on understanding discount patterns, campaign profitability, returns, and
 - Return Rate by Product Category
 - Operational Cost Analysis by Sales Channel
 - Country Performance Map
+
+<img width="1532" height="860" alt="page 2" src="https://github.com/user-attachments/assets/25ede88f-fc99-4e54-9ad7-be75d3f35165" />
+
 
 ## 🛠️ Tools & Technologies
 
